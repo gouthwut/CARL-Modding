@@ -3,51 +3,55 @@
 </p>
 
 <p align="center">
-  Устанавливайте моды для <strong>Project C.A.R.L.</strong> из каталога, выбирайте активные моды и запускайте игру из одного окна.
+  Install mods for <strong>Project C.A.R.L.</strong> from the catalog, choose which ones to enable and launch the game from one window.
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/get-ru.png" width="306" alt="Скачать CarlModdingSetup.exe · Windows x64"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/get-en.png" width="306" alt="Download CarlModdingSetup.exe · Windows x64"></a>
 </p>
 
 <p align="center">
-  <strong>Русский</strong> · <a href="README.en.md">English</a>
-  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/releases/latest">Последний релиз</a>
-  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/issues/new">Сообщить об ошибке</a>
+  <strong>English</strong> · <a href="README.ru.md">Русский</a>
+  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/releases/latest">Latest release</a>
+  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/issues/new">Report an issue</a>
 </p>
 
-## Установка
+## Installation
 
-Понадобятся **Windows x64**, установленная игра и интернет. Версию менеджера **0.1.2** проверили на **Project C.A.R.L. 0.10.148**.
+You need **Windows x64**, an installed copy of the game and an internet connection. This release targets **Project C.A.R.L. 0.10.148**.
 
-1. Закройте игру и запустите [CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe). Остальные файлы установщик скачает сам.
-2. Выберите папку с `CARL.exe` и отдельную папку для менеджера. Для игры с модами оставьте SDK выключенным.
-3. Нажмите **Установить** и подтвердите загрузку компонентов. После установки откройте **CARL Modding**.
+1. Close the game and run [CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe). Setup downloads the remaining files.
+2. Select the folder containing `CARL.exe` and a separate folder for the manager. Leave the SDK unchecked if you only want to play.
+3. Click **Install** and confirm each component. Open **CARL Modding** when setup finishes.
 
-Установщик создаст в папке игры каталоги `mods` и `mods-disabled` и запишет настройки запуска.
+Setup creates the `mods` and `mods-disabled` folders in the game directory and writes its launch configuration.
 
-## Первый мод · Air Cannon
+**Already using CARL Modding?** Close the game, go to **Settings and logs → Update loader and SDK**, then restart the manager when prompted.
 
-Откройте **Каталог модов → Air Cannon → Установить**. Затем выберите **Играть → Запустить игру**. В игре возьмите воздушную пушку, удерживайте левую кнопку мыши для зарядки и отпустите её. Чем дольше заряд, тем сильнее поток воздуха оттолкнёт персонажей и предметы.
+[![CARL Modding 0.1.3 home screen with Air Cannon enabled](media/home-en.png)](media/home-en.png)
 
-| Выбор мода в каталоге | Полный заряд в игре |
+## Your first mod · Air Cannon
+
+Choose **Mod catalog → Air Cannon → Install**, then **Play → Launch game**. Equip the Air Cannon, hold the left mouse button to charge it and release to fire. A longer charge pushes characters and objects farther away.
+
+| In the mod catalog | Fully charged in game |
 | :---: | :---: |
-| [![Карточка Air Cannon в менеджере](media/catalog-ru.png)](media/catalog-ru.png) | [![Вид от первого лица с заряженной пушкой](media/air-cannon.png)](media/air-cannon.png) |
+| [![Air Cannon in the manager](media/catalog-en.png)](media/catalog-en.png) | [![First-person view with the Air Cannon fully charged](media/air-cannon.png)](media/air-cannon.png) |
 
-Уже есть файл `.carlmod` или `.zip`? Откройте **Мои моды → Установить из файла**. Снимите галочку рядом с модом, чтобы отключить его. Изменения вступят в силу при следующем запуске игры.
+Already have a `.carlmod` or `.zip` package? Choose **My mods → Install from file**. Uncheck a mod to disable it. Changes take effect the next time you launch the game.
 
-## Разработка модов
+## Creating mods
 
-В разделе **SDK для модов** нажмите **Установить SDK**. Для сборки понадобится .NET SDK 8 или новее. Если подходящей версии нет, менеджер предложит установить её через WinGet.
+Open **Mod SDK** and click **Install SDK**. Building mods requires .NET SDK 8 or later. If a compatible version is missing, the manager offers to install it through WinGet.
 
-| Задача | Действие в менеджере |
+| Task | Manager action |
 | --- | --- |
-| Создать оружие по шаблону WeaponMod | **Создать проект** |
-| Собрать и проверить мод в игре | **Выбрать проект и установить** |
-| Подготовить архив для других игроков | **Собрать .carlmod** |
+| Start a weapon mod from the WeaponMod template | **Create project** |
+| Build and test a mod in the game | **Choose project and install** |
+| Package a mod for other players | **Build .carlmod** |
 
-## Если игра не запускается
+## Troubleshooting
 
-При тестировании первый запуск завершился с ошибкой `0xC0000005`. Повторные запуски без модов и с Air Cannon прошли успешно. Причина первого сбоя пока неизвестна.
+During testing of 0.1.2, the first launch failed with `0xC0000005`. Later launches succeeded both with and without Air Cannon. The cause of the initial crash is still unknown.
 
-Если сбой повторится, [создайте обращение](https://github.com/gouthwut/CARL-Modding/issues/new). Укажите версии игры и менеджера, активные моды и шаги до ошибки. Журнал доступен в разделе **Настройки и логи**. Перед публикацией удалите из него личные данные и пути с именем пользователя.
+If the problem recurs, [open an issue](https://github.com/gouthwut/CARL-Modding/issues/new). Include your game and manager versions, active mods and steps to reproduce the crash. Find the log in **Settings and logs**. Remove personal information and paths containing your username before posting.
