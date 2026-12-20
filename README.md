@@ -1,22 +1,53 @@
-# CARL Modding
+<p align="center">
+  <img src="media/carl-modding.png" width="100%" alt="CARL Modding · Project C.A.R.L.">
+</p>
 
-## [Скачать CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe)
+<p align="center">
+  Устанавливайте моды для <strong>Project C.A.R.L.</strong> из каталога, выбирайте активные моды и запускайте игру из одного окна.
+</p>
 
-Windows x64 · Project C.A.R.L. 0.10.148 · Русский / English
+<p align="center">
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/get-ru.png" width="306" alt="Скачать CarlModdingSetup.exe · Windows x64"></a>
+</p>
 
-1. Закройте игру. Скачайте только **CarlModdingSetup.exe** и запустите его.
-2. Выберите папку с CARL.exe и отдельную папку для CARL Modding.
-3. Нажмите **Установить** и подтвердите загрузку каждого компонента. Для загрузки нужен интернет.
-4. Откройте **Каталог модов**, выберите Air Cannon и нажмите **Установить**. Запускайте игру из менеджера.
+<p align="center">
+  <strong>Русский</strong> · <a href="README.en.md">English</a>
+  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/releases/latest">Последний релиз</a>
+  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/issues/new">Сообщить об ошибке</a>
+</p>
 
-Для игры с модами SDK не нужен. Если хотите создавать моды, отметьте **Установить SDK для разработки модов**. Если на компьютере нет .NET SDK 8 или новее, установщик предложит установить его через WinGet.
+## Установка
 
-Установщик создаёт в папке игры каталог mods и записывает настройки запуска. Игра в комплект не входит. Это предварительная сборка. Проверена установка в тестовой папке, запуск с игрой ещё не проверен.
+Понадобятся **Windows x64**, установленная игра и интернет. Версию менеджера **0.1.2** проверили на **Project C.A.R.L. 0.10.148**.
 
-## [Download CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe)
+1. Закройте игру и запустите [CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe). Остальные файлы установщик скачает сам.
+2. Выберите папку с `CARL.exe` и отдельную папку для менеджера. Для игры с модами оставьте SDK выключенным.
+3. Нажмите **Установить** и подтвердите загрузку компонентов. После установки откройте **CARL Modding**.
 
-Close the game. Download and run **CarlModdingSetup.exe** only. Select the folder containing CARL.exe and a separate folder for CARL Modding. Click **Install** and confirm each component. An internet connection is required.
+Установщик создаст в папке игры каталоги `mods` и `mods-disabled` и запишет настройки запуска.
 
-Open **Mod catalog** to install Air Cannon, then launch the game from the manager. Only mod developers need the optional SDK. Setup offers to install the .NET SDK via WinGet if needed.
+## Первый мод · Air Cannon
 
-Setup creates a mods folder in the game directory and writes its launch configuration. The game is not included. This early build was tested with an installation fixture. In-game launch has not been verified.
+Откройте **Каталог модов → Air Cannon → Установить**. Затем выберите **Играть → Запустить игру**. В игре возьмите воздушную пушку, удерживайте левую кнопку мыши для зарядки и отпустите её. Чем дольше заряд, тем сильнее поток воздуха оттолкнёт персонажей и предметы.
+
+| Выбор мода в каталоге | Полный заряд в игре |
+| :---: | :---: |
+| [![Карточка Air Cannon в менеджере](media/catalog-ru.png)](media/catalog-ru.png) | [![Вид от первого лица с заряженной пушкой](media/air-cannon.png)](media/air-cannon.png) |
+
+Уже есть файл `.carlmod` или `.zip`? Откройте **Мои моды → Установить из файла**. Снимите галочку рядом с модом, чтобы отключить его. Изменения вступят в силу при следующем запуске игры.
+
+## Разработка модов
+
+В разделе **SDK для модов** нажмите **Установить SDK**. Для сборки понадобится .NET SDK 8 или новее. Если подходящей версии нет, менеджер предложит установить её через WinGet.
+
+| Задача | Действие в менеджере |
+| --- | --- |
+| Создать оружие по шаблону WeaponMod | **Создать проект** |
+| Собрать и проверить мод в игре | **Выбрать проект и установить** |
+| Подготовить архив для других игроков | **Собрать .carlmod** |
+
+## Если игра не запускается
+
+При тестировании первый запуск завершился с ошибкой `0xC0000005`. Повторные запуски без модов и с Air Cannon прошли успешно. Причина первого сбоя пока неизвестна.
+
+Если сбой повторится, [создайте обращение](https://github.com/gouthwut/CARL-Modding/issues/new). Укажите версии игры и менеджера, активные моды и шаги до ошибки. Журнал доступен в разделе **Настройки и логи**. Перед публикацией удалите из него личные данные и пути с именем пользователя.
