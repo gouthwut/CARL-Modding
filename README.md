@@ -7,26 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/get-en.png" width="306" alt="Download CarlModdingSetup.exe · Windows x64"></a>
+  <strong>Downloads and updates are temporarily unavailable. Previous releases have been withdrawn.</strong>
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="README.ru.md">Русский</a>
-  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/releases/latest">Latest release</a>
   &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/issues/new">Report an issue</a>
 </p>
-
-## Installation
-
-You need **Windows x64**, an installed copy of the game and an internet connection. This release targets **Project C.A.R.L. 0.10.148**.
-
-1. Close the game and run [CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe). Setup downloads the remaining files.
-2. Select the folder containing `CARL.exe` and a separate folder for the manager. Leave the SDK unchecked if you only want to play.
-3. Click **Install** and confirm each component. Open **CARL Modding** when setup finishes.
-
-Setup creates the `mods` and `mods-disabled` folders in the game directory and writes its launch configuration.
-
-**Already using CARL Modding?** Close the game, go to **Settings and logs → Update loader and SDK**, then restart the manager when prompted.
 
 [![CARL Modding 0.1.3 home screen with Air Cannon enabled](media/home-en.png)](media/home-en.png)
 

@@ -1,3 +1,3 @@
 # CARL Modding
 
-[English instructions and download](README.md) · [Инструкция на русском](README.ru.md)
+[English](README.md) · [Русский](README.ru.md)

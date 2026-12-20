@@ -7,26 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/get-ru.png" width="306" alt="Скачать CarlModdingSetup.exe · Windows x64"></a>
+  <strong>Загрузка и обновления временно недоступны. Предыдущие версии сняты с публикации.</strong>
 </p>
 
 <p align="center">
   <a href="README.md">English</a> · <strong>Русский</strong>
-  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/releases/latest">Последний релиз</a>
   &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/issues/new">Сообщить об ошибке</a>
 </p>
-
-## Установка
-
-Понадобятся **Windows x64**, установленная игра и интернет. Сборка рассчитана на **Project C.A.R.L. 0.10.148**.
-
-1. Закройте игру и запустите [CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe). Остальные файлы установщик скачает сам.
-2. Выберите папку с `CARL.exe` и отдельную папку для менеджера. Для игры с модами оставьте SDK выключенным.
-3. Нажмите **Установить** и подтвердите загрузку компонентов. После установки откройте **CARL Modding**.
-
-Установщик создаст в папке игры каталоги `mods` и `mods-disabled` и запишет настройки запуска.
-
-**Менеджер уже установлен?** Закройте игру, откройте **Настройки и логи → Обновить лоадер и SDK** и подтвердите перезапуск менеджера.
 
 [![Главный экран CARL Modding 0.1.3 с включённым Air Cannon](media/home-ru.png)](media/home-ru.png)
 
