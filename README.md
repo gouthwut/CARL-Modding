@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe">Download CARL Modding 0.2.0 for Windows x64</a></strong>
+  <strong><a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe">Download CARL Modding 0.2.2 for Windows x64</a></strong>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 [![CARL Modding 0.1.3 home screen with Air Cannon enabled](media/home-en.png)](media/home-en.png)
 
-Run the installer and select the folder containing `CARL.exe`. The SDK and Air Cannon are optional. GitHub sign-in, mod submissions and moderation are still in development and are hidden in 0.2.0. [Release notes and files](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.2.0)
+Run the installer and select the folder containing `CARL.exe`. The SDK and Air Cannon are optional. Sign in with GitHub in the manager to submit a mod or moderate the catalog. [Release notes and files](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.2.2)
 
 ## Your first mod · Air Cannon
 
@@ -30,6 +30,8 @@ Choose **Mod catalog → Air Cannon → Install**, then **Play → Launch game**
 Already have a `.carlmod` or `.zip` package? Choose **My mods → Install from file**. Uncheck a mod to disable it. Changes take effect the next time you launch the game.
 
 ## Creating mods
+
+Update the SDK independently of the manager using the [SDK release](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.2.0).
 
 Open **Mod SDK** and click **Install SDK**. Building mods requires .NET SDK 8 or later. If a compatible version is missing, the manager offers to install it through WinGet.
 
