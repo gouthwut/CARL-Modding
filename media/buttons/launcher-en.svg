@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="68" viewBox="0 0 304 68" role="img" aria-label="Download launcher · CarlModdingSetup.exe">
+  <title>Download launcher · CarlModdingSetup.exe</title>
+  <path d="M1 1H291L303 13V67H13L1 55Z" fill="#ff7538" stroke="#ff7538" stroke-width="2"/>
+  <path d="M35 19v21m-9-9 9 9 9-9M21 39v9h28v-9" fill="none" stroke="#101820" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 14v40" stroke="#101820" opacity=".36"/>
+  <text x="85" y="31" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#101820">Download launcher</text>
+  <text x="86" y="51" font-family="Consolas,monospace" font-size="13" letter-spacing=".35" fill="#322015">CarlModdingSetup.exe</text>
+  <path d="M275 58l4-9h4l-4 9zm7 0 4-9h4l-4 9zm7 0 4-9h4l-4 9z" fill="#101820" opacity=".65"/>
+</svg>

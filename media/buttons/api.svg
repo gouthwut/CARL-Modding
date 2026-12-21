@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="171" height="26" viewBox="0 0 171 26" role="img" aria-label="GAME API 0.10.148">
+  <title>GAME API 0.10.148</title>
+  <rect width="171" height="26" rx="4" fill="#15212b"/>
+  <path d="M86 0v26" stroke="#374757"/>
+  <text y="17.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" x="43.0" fill="#c6d2dc">GAME API</text>
+  <text y="18" text-anchor="middle" font-family="Consolas,monospace" font-size="13.5" font-weight="700" x="128.5" fill="#ff854d">0.10.148</text>
+</svg>

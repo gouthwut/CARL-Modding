@@ -1,48 +1,127 @@
 <p align="center">
-  <img src="media/carl-modding.png" width="100%" alt="CARL Modding · Project C.A.R.L.">
+  <img src="media/carl-modding.png" width="100%" alt="CARL Modding for Project C.A.R.L.">
 </p>
 
 <p align="center">
-  Install mods for <strong>Project C.A.R.L.</strong> from the catalog, choose which ones to enable and launch the game from one window.
+  <strong>English</strong> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe">Download CARL Modding 0.2.3 for Windows x64</a></strong>
+  Install mods for <strong>Project C.A.R.L.</strong>, switch between profiles and build your own mods in C#.
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.ru.md">Русский</a>
-  &nbsp; / &nbsp; <a href="https://github.com/gouthwut/CARL-Modding/issues/new">Report an issue</a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/buttons/launcher-en.svg" alt="Download CARL Modding 0.3.1 for Windows x64"></a>
+  &nbsp;
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.3.0/sdk.zip"><img src="media/buttons/sdk-en.svg" alt="Download SDK 0.3.0 as a ZIP archive"></a>
 </p>
 
-[![CARL Modding 0.1.3 home screen with Air Cannon enabled](media/home-en.png)](media/home-en.png)
+<p align="center">
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.1"><img src="media/buttons/launcher.svg" alt="Launcher 0.3.1 release notes"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.3.0"><img src="media/buttons/sdk.svg" alt="SDK 0.3.0 release notes"></a>
+  <img src="media/buttons/windows.svg" alt="Windows x64">
+  <img src="media/buttons/api.svg" alt="Target game API 0.10.148">
+</p>
 
-Run the installer and select the folder containing `CARL.exe`. The SDK and Air Cannon are optional. Sign in with GitHub in the manager to submit a mod or moderate the catalog. [Release notes and files](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.2.3)
+<p align="center">
+  <a href="#quick-start">Quick start</a> &nbsp; / &nbsp;
+  <a href="#profiles-and-updates">Profiles and updates</a> &nbsp; / &nbsp;
+  <a href="#mod-development">Mod development</a> &nbsp; / &nbsp;
+  <a href="#troubleshooting">Troubleshooting</a>
+</p>
 
-## Your first mod · Air Cannon
+## Quick start
 
-Choose **Mod catalog → Air Cannon → Install**, then **Play → Launch game**. Equip the Air Cannon, hold the left mouse button to charge it and release to fire. A longer charge pushes characters and objects farther away.
+Start with Project C.A.R.L. installed on Windows x64. **You only need the launcher to play with mods.** The SDK is for mod development.
 
-| In the mod catalog | Fully charged in game |
+1. Close the game and run [CarlModdingSetup.exe](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe).
+2. Select the game folder containing `CARL.exe`. Choose a separate folder **outside the game folder** for CARL Modding and click **Install**.
+3. In the launcher, open **Mod catalog → Air Cannon → Install**. If you selected Air Cannon during setup, check that it is enabled in **My mods**.
+4. Choose **Play → Launch game**. Equip the Air Cannon, hold the left mouse button to charge it and release to push characters and objects away.
+
+| Find a mod in the catalog | Check active mods before launch |
 | :---: | :---: |
-| [![Air Cannon in the manager](media/catalog-en.png)](media/catalog-en.png) | [![First-person view with the Air Cannon fully charged](media/air-cannon.png)](media/air-cannon.png) |
+| [![Air Cannon details and Install button](media/ui/en-catalog.png)](media/ui/en-catalog.png) | [![Play screen with the game version and available weapon slots](media/ui/en-play.png)](media/ui/en-play.png) |
 
-Already have a `.carlmod` or `.zip` package? Choose **My mods → Install from file**. Uncheck a mod to disable it. Changes take effect the next time you launch the game.
+*Screenshots show an example library. The live catalog may differ.*
 
-## Creating mods
+**Mod catalog** lets you search by name, filter by category and save favorites.
 
-Update the SDK independently of the manager using the [SDK release](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.2.0).
+**Already have a package?** Drag one or more `.carlmod` or `.zip` files into **My mods**, or choose **Install from file**. Use **Configure** to adjust settings. Clear the checkbox to disable a mod on the next launch. Only install mods you trust. Their DLLs run inside the game.
 
-Open **Mod SDK** and click **Install SDK**. Building mods requires .NET SDK 8 or later. If a compatible version is missing, the manager offers to install it through WinGet.
+## Profiles and updates
 
-| Task | Manager action |
+Keep a working setup while you try a new mod. In **Profiles**, click **Mark as working**, then **Duplicate** and **Activate** the copy. Switch back to restore the original selection and settings. **Installed mod versions are shared across profiles.** Use **Import** and **Export** to share a `.carlprofile` file. Leave out `.cfg` files to share just the mod list.
+
+| Save a working setup | Manage updates separately |
+| :---: | :---: |
+| [![Profiles with duplicate, activate, import and export controls](media/ui/en-profiles.png)](media/ui/en-profiles.png) | [![Stable channel with separate launcher, SDK and mod controls](media/ui/en-updates.png)](media/ui/en-updates.png) |
+
+| Component | How to update |
 | --- | --- |
-| Start a weapon mod from the WeaponMod template | **Create project** |
-| Build and test a mod in the game | **Choose project and install** |
-| Package a mod for other players | **Build .carlmod** |
+| [Launcher 0.3.1](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.1) | In **Updates**, select **Stable** and click **Check**. If an update is available, choose **Download launcher**, then **Restart**. For background downloads, enable startup checks and **Auto-download launcher**. The launcher verifies the size, SHA-256 and version before applying the update. |
+| [SDK 0.3.0](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.3.0) | Use **Update SDK** or enable **Auto-update SDK**. **Keep previous SDK** makes rollback available. Restoring it turns off automatic SDK updates. |
+| Mods | In **My mods → More**, pin a version, enable automatic updates or restore a previous version when one is available. Updates preserve settings and the enabled state. |
+
+## Mod development
+
+1. Enable **Diagnostics → Developer mode**. Choose **Mod SDK → Install SDK** and install **.NET SDK 8 or later**.
+2. Check **Diagnostics → Interop / Game API**. If it is missing, launch the game once through CARL Modding and exit. BepInEx generates the local assemblies. The SDK targets Project C.A.R.L. **0.10.148**.
+3. In **Projects**, choose **New** and pick a template, or **Open** an existing project. Edit `Plugin.cs` in VS Code, Visual Studio or Rider. Set a unique ID and a three-part version in `mod.json`.
+4. **Build** and **Validate**, then **Install** to try the mod locally. **Pack** creates a `.carlmod` in `dist/`. To submit it for review, open **Publish a mod** and sign in with GitHub.
+
+| Projects | Diagnostics |
+| :---: | :---: |
+| [![Project commands for building, validation, packaging and AI context](media/ui/en-projects.png)](media/ui/en-projects.png) | [![Developer mode and checks for Interop, the SDK and dependencies](media/ui/en-health.png)](media/ui/en-health.png) |
+
+### Seven SDK templates
+
+| Template | Starting point |
+| --- | --- |
+| `ranged` | A firearm with adjustable magazine size and recoil |
+| `melee` | A club with a custom hit profile |
+| `tool` | A push tool with adjustable force and effects |
+| `prop` | A crate you can spawn with `F7` |
+| `gameplay` | A physics action that lifts props with `F8` |
+| `ui` | A HUD overlay showing elapsed time |
+| `empty` | A minimal BepInEx plugin that logs when loaded |
+
+<details>
+<summary><strong>PowerShell walkthrough · Build a tool and inspect the package</strong></summary>
+
+Add the installed `sdk` folder containing `carlmod.exe` to your `PATH`. Open PowerShell in a writable workspace. The `--dir .` option creates the project here.
+
+```powershell
+carlmod init Magnet --template tool --dir .
+Set-Location Magnet
+carlmod build
+carlmod validate
+carlmod api RagdollBody
+carlmod context
+carlmod pack
+carlmod inspect dist/local.magnet.carlmod
+```
+
+Validating source code runs a build. Use trusted projects. To check a packaged mod without running its DLL, use `carlmod validate dist/local.magnet.carlmod`.
+
+</details>
+
+### Blender and GLB
+
+Install `sdk/blender/carl_export.py` in **Blender 4.5**. In the **CARL** sidebar, place `Grip_R`, `Grip_L` and `Muzzle` at the 3D cursor. Model in metres, with +Y forward and Z up. Export to `assets/model.glb` and call `SetModel("assets/model.glb")`. The build generates the `.carlmesh` file.
+
+GLB supports solid base colors, metallic and roughness values, and animation of rigid parts. Texture maps, skeletal animation and morph targets are unsupported. See `sdk/docs/MODEL_IMPORT.md` for the export settings.
+
+### API and AI assistants
+
+**Projects → Browse API** searches signatures in your local game assemblies. Try `carlmod api RagdollBody` to find a type by name. See `sdk/docs/API_REFERENCE.md` for weapon and tool registration, physics, NPCs, hand placement, HUD, input, sound and effects.
+
+**AI context** (`carlmod context`) writes `PROJECT_CONTEXT.md`, `SDK_REFERENCE.md`, `AGENTS.md`, `CLAUDE.md` and `GAME_API_INDEX.json` locally for your coding assistant. Run it again after a game update to see added and removed signatures in `API_DIFF.txt`. Keep game assemblies and the generated API index out of public packages.
 
 ## Troubleshooting
 
-During testing of 0.1.2, the first launch failed with `0xC0000005`. Later launches succeeded both with and without Air Cannon. The cause of the initial crash is still unknown.
+**“Wait for the current operation or close the game” even after exiting?** [Launcher 0.3.1](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.1) ignores exited processes and copies of `CARL.exe` in other folders. A real block shows the running game's PID or the pending operation. If 0.3.0 blocks its own update, close the launcher and run the [installer](https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe) with your existing CARL Modding folder.
 
-If the problem recurs, [open an issue](https://github.com/gouthwut/CARL-Modding/issues/new). Include your game and manager versions, active mods and steps to reproduce the crash. Find the log in **Settings and logs**. Remove personal information and paths containing your username before posting.
+- **Crash after a mod change.** Open the arrow next to **Launch game** and choose **Without mods**, **Last working profile** or **Verbose logging** for one launch. Leave the launcher open until the game exits so it can restore your setup.
+- **Missing files or a mod conflict.** Run **Diagnostics → Check** to review components and weapon slots. **Check dependencies** can install missing mods from the catalog. **Restore files** replaces missing runtime files.
+- **Still stuck?** [Open an issue](https://github.com/gouthwut/CARL-Modding/issues/new) with steps to reproduce and the report from **Diagnostics → Export summary**. It omits paths and log lines. If you add excerpts from **Settings and logs**, remove personal details first.

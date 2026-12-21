@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="68" viewBox="0 0 242 68" role="img" aria-label="Скачать SDK · sdk.zip">
+  <title>Скачать SDK · sdk.zip</title>
+  <path d="M1 1H229L241 13V67H13L1 55Z" fill="#131e28" stroke="#ff7538" stroke-width="2"/>
+  <path d="M28 26 19 34 28 42M44 26 53 34 44 42M39 21 33 47" fill="none" stroke="#ff7538" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 14v40" stroke="#ff7538" opacity=".36"/>
+  <text x="85" y="31" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#fff9ed">Скачать SDK</text>
+  <text x="86" y="51" font-family="Consolas,monospace" font-size="13" letter-spacing=".35" fill="#bacbd9">sdk.zip</text>
+  <path d="M213 58l4-9h4l-4 9zm7 0 4-9h4l-4 9zm7 0 4-9h4l-4 9z" fill="#ff7538" opacity=".65"/>
+</svg>
