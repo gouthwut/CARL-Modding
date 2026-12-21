@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe">Download CARL Modding 0.2.2 for Windows x64</a></strong>
+  <strong><a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe">Download CARL Modding 0.2.3 for Windows x64</a></strong>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 [![CARL Modding 0.1.3 home screen with Air Cannon enabled](media/home-en.png)](media/home-en.png)
 
-Run the installer and select the folder containing `CARL.exe`. The SDK and Air Cannon are optional. Sign in with GitHub in the manager to submit a mod or moderate the catalog. [Release notes and files](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.2.2)
+Run the installer and select the folder containing `CARL.exe`. The SDK and Air Cannon are optional. Sign in with GitHub in the manager to submit a mod or moderate the catalog. [Release notes and files](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.2.3)
 
 ## Your first mod · Air Cannon
 
