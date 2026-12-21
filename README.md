@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/buttons/launcher-en.svg" alt="Download CARL Modding 0.3.2 for Windows x64"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/buttons/launcher-en.svg" alt="Download CARL Modding 0.3.3 for Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.3.0/sdk.zip"><img src="media/buttons/sdk-en.svg" alt="Download SDK 0.3.0 as a ZIP archive"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.4.1/sdk.zip"><img src="media/buttons/sdk-en.svg" alt="Download SDK 0.4.1 as a ZIP archive"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.2"><img src="media/buttons/launcher.svg" alt="Launcher 0.3.2 release notes"></a>
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.3.0"><img src="media/buttons/sdk.svg" alt="SDK 0.3.0 release notes"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3"><img src="media/buttons/launcher.svg" alt="Launcher 0.3.3 release notes"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.4.1"><img src="media/buttons/sdk.svg" alt="SDK 0.4.1 release notes"></a>
   <img src="media/buttons/windows.svg" alt="Windows x64">
   <img src="media/buttons/api.svg" alt="Target game API 0.10.148">
 </p>
@@ -30,7 +30,7 @@
   <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**New in [0.3.2](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.2)** · Check active mods and free weapon slots on the Play screen. Switch profiles or languages from the top bar on any page.
+**New in [0.3.3](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3)** · Submit a mod with a description, cover and screenshots. The catalog displays download counts.
 
 ## Quick start
 
@@ -61,8 +61,8 @@ Keep a working setup while you try a new mod. In **Profiles**, click **Mark as w
 
 | Component | How to update |
 | --- | --- |
-| [Launcher 0.3.2](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.2) | In **Updates**, select **Stable** and click **Check**. If an update is available, choose **Download launcher**, then **Restart**. For background downloads, enable startup checks and **Auto-download launcher**. The launcher verifies the size, SHA-256 and version before applying the update. |
-| [SDK 0.3.0](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.3.0) | Use **Update SDK** or enable **Auto-update SDK**. **Keep previous SDK** makes rollback available. Restoring it turns off automatic SDK updates. |
+| [Launcher 0.3.3](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3) | In **Updates**, select **Stable** and click **Check**. If an update is available, choose **Download launcher**, then **Restart**. For background downloads, enable startup checks and **Auto-download launcher**. The launcher verifies the size, SHA-256 and version before applying the update. |
+| [SDK 0.4.1](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.4.1) | Use **Update SDK** or enable **Auto-update SDK**. **Keep previous SDK** makes rollback available. Restoring it turns off automatic SDK updates. |
 | Mods | In **My mods → More**, pin a version, enable automatic updates or restore a previous version when one is available. Updates preserve settings and the enabled state. |
 
 ## Mod development
@@ -117,6 +117,8 @@ GLB supports solid base colors, metallic and roughness values, and animation of 
 ### API and AI assistants
 
 **Projects → Browse API** searches signatures in your local game assemblies. Try `carlmod api RagdollBody` to find a type by name. See `sdk/docs/API_REFERENCE.md` for weapon and tool registration, physics, NPCs, hand placement, HUD, input, sound and effects.
+
+Use ConstructionKit for custom parts in Construction Tool. RegisterParts lets one mod offer several parts. See sdk/docs/CONSTRUCTION.md for an example and API options.
 
 **AI context** (`carlmod context`) writes `PROJECT_CONTEXT.md`, `SDK_REFERENCE.md`, `AGENTS.md`, `CLAUDE.md` and `GAME_API_INDEX.json` locally for your coding assistant. Run it again after a game update to see added and removed signatures in `API_DIFF.txt`. Keep game assemblies and the generated API index out of public packages.
 

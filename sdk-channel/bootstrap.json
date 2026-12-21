@@ -1,10 +1,10 @@
 {
   "files": {
     "sdk.zip": {
-      "sha256": "b481b33197df1e46679ababb0746bd32f1e8a26133beb31fb8939fd6f5372cda",
-      "size": 408232,
-      "url": "https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.3.0/sdk.zip"
+      "sha256": "c53610730912643ca66815f70e594a631aa43cb8e1503d927aa8288a7f2b0318",
+      "size": 427949,
+      "url": "https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.4.1/sdk.zip"
     }
   },
-  "version": "0.3.0"
+  "version": "0.4.1"
 }
