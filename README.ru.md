@@ -13,12 +13,12 @@
 <p align="center">
   <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/buttons/launcher-ru.svg" alt="Скачать CARL Modding 0.3.3 для Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.4.1/sdk.zip"><img src="media/buttons/sdk-ru.svg" alt="Скачать SDK 0.4.1 в архиве ZIP"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.6.1/sdk.zip"><img src="media/buttons/sdk-ru.svg" alt="Скачать SDK 0.6.1 в архиве ZIP"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3"><img src="media/buttons/launcher.svg" alt="Что нового в лаунчере 0.3.3"></a>
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.4.1"><img src="media/buttons/sdk.svg" alt="Что нового в SDK 0.4.1"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.6.1"><img src="media/buttons/sdk.svg" alt="Что нового в SDK 0.6.1"></a>
   <img src="media/buttons/windows.svg" alt="Windows x64">
   <img src="media/buttons/api.svg" alt="Версия API игры 0.10.148">
 </p>
@@ -62,7 +62,7 @@
 | Компонент | Как обновить |
 | --- | --- |
 | [Лаунчер 0.3.3](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3) | В разделе **Обновления** выберите **Stable** и нажмите **Проверить**. Если доступна новая версия, нажмите **Скачать лаунчер**, затем **Перезапустить**. Для фоновой загрузки включите проверку при запуске и **Автозагрузку лаунчера**. Перед установкой лаунчер сверит размер, SHA-256 и версию файла. |
-| [SDK 0.4.1](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.4.1) | Нажмите **Обновить SDK** или включите **Автообновление SDK**. Для отката включите **Хранить предыдущий SDK**. После отката автоматическое обновление SDK отключается. |
+| [SDK 0.6.1](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.6.1) | Нажмите **Обновить SDK** или включите **Автообновление SDK**. Для отката включите **Хранить предыдущий SDK**. После отката автоматическое обновление SDK отключается. |
 | Моды | В меню **Мои моды → Ещё** закрепите версию, включите автообновление или верните предыдущую версию, если она сохранилась. После обновления сохраняются настройки и выбор активных модов. |
 
 ## Разработка модов
