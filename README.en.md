@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/buttons/launcher-en.svg" alt="Download CARL Modding 0.3.3 for Windows x64"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/latest/download/CarlModdingSetup.exe"><img src="media/buttons/launcher-en.svg" alt="Download CARL Modding 0.4.0 for Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.6.1/sdk.zip"><img src="media/buttons/sdk-en.svg" alt="Download SDK 0.6.1 as a ZIP archive"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/download/sdk-v0.7.0/sdk.zip"><img src="media/buttons/sdk-en.svg" alt="Download SDK 0.7.0 as a ZIP archive"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3"><img src="media/buttons/launcher.svg" alt="Launcher 0.3.3 release notes"></a>
-  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.6.1"><img src="media/buttons/sdk.svg" alt="SDK 0.6.1 release notes"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/v0.4.0"><img src="media/buttons/launcher.svg" alt="Launcher 0.4.0 release notes"></a>
+  <a href="https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.7.0"><img src="media/buttons/sdk.svg" alt="SDK 0.7.0 release notes"></a>
   <img src="media/buttons/windows.svg" alt="Windows x64">
   <img src="media/buttons/api.svg" alt="Target game API 0.10.148">
 </p>
@@ -30,7 +30,7 @@
   <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**New in [0.3.3](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3)** · Submit a mod with a description, cover and screenshots. The catalog displays download counts.
+**New in [0.4.0](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.4.0)** · A redesigned launcher, built-in Mods menu, Workshop collections, versioned modpacks and profile recovery.
 
 ## Quick start
 
@@ -47,13 +47,17 @@ Start with Project C.A.R.L. installed on Windows x64. **You only need the launch
 
 *Screenshots show an example library. The live catalog may differ.*
 
-In **Mod catalog**, switch between cards and a list with a details pane. Search by name, filter by category or save favorites.
+In **Mod catalog**, switch between cards and a list with a details pane. In **Workshop**, find collections and author pages or save your own collection as a profile.
 
 **Already have a package?** Drag one or more `.carlmod` or `.zip` files into **My mods**, or choose **Install from file**. Use **Configure** to adjust settings. Use the switch beside a mod to disable it for the next launch. Only install mods you trust. Their DLLs run inside the game.
 
+## Mods in game
+
+Choose **Mods** in the game menu or press **F10**. The tab shows which plugins loaded. **Configure** opens the settings a mod exposes. **Enable** and **Disable** apply on the next world for supporting mods, or the next launch through CARL Modding for other mods. The menu ships with the launcher.
+
 ## Profiles and updates
 
-Keep a working setup while you try a new mod. In **Profiles**, click **Mark as working**, then **Duplicate** and **Activate** the copy. Switch back to restore the original selection and settings. **Installed mod versions are shared across profiles.** Use **Import** and **Export** to share a `.carlprofile` file. Leave out `.cfg` files to share just the mod list.
+Keep a working setup while you try a new mod. In **Profiles**, click **Mark as working**, then **Duplicate** and **Activate** the copy. Switch back to restore the original selection, settings and versions from local history or the catalog. See previous setups in **My mods → History**. Use **Import** and **Export** to share a `.carlpack` file. Leave out `.cfg` files to share just the mod list.
 
 | Save a working setup | Manage updates separately |
 | :---: | :---: |
@@ -61,8 +65,8 @@ Keep a working setup while you try a new mod. In **Profiles**, click **Mark as w
 
 | Component | How to update |
 | --- | --- |
-| [Launcher 0.3.3](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.3.3) | In **Updates**, select **Stable** and click **Check**. If an update is available, choose **Download launcher**, then **Restart**. For background downloads, enable startup checks and **Auto-download launcher**. The launcher verifies the size, SHA-256 and version before applying the update. |
-| [SDK 0.6.1](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.6.1) | Use **Update SDK** or enable **Auto-update SDK**. **Keep previous SDK** makes rollback available. Restoring it turns off automatic SDK updates. |
+| [Launcher 0.4.0](https://github.com/gouthwut/CARL-Modding/releases/tag/v0.4.0) | In **Updates**, select **Stable** and click **Check**. If an update is available, choose **Download launcher**, then **Restart**. For background downloads, enable startup checks and **Auto-download launcher**. The launcher verifies the size, SHA-256 and version before applying the update. |
+| [SDK 0.7.0](https://github.com/gouthwut/CARL-Modding/releases/tag/sdk-v0.7.0) | Use **Update SDK** or enable **Auto-update SDK**. **Keep previous SDK** makes rollback available. Restoring it turns off automatic SDK updates. |
 | Mods | In **My mods → More**, pin a version, enable automatic updates or restore a previous version when one is available. Updates preserve settings and the enabled state. |
 
 ## Mod development
@@ -76,7 +80,7 @@ Keep a working setup while you try a new mod. In **Profiles**, click **Mark as w
 | :---: | :---: |
 | [![Project commands for building, validation, packaging and AI context](media/ui/en-projects.png)](media/ui/en-projects.png) | [![Developer mode and checks for Interop, the SDK and dependencies](media/ui/en-health.png)](media/ui/en-health.png) |
 
-### Seven SDK templates
+### SDK templates
 
 | Template | Starting point |
 | --- | --- |
@@ -86,6 +90,7 @@ Keep a working setup while you try a new mod. In **Profiles**, click **Mark as w
 | `prop` | A crate you can spawn with `F7` |
 | `gameplay` | A physics action that lifts props with `F8` |
 | `ui` | A HUD overlay showing elapsed time |
+| `npc` | An example of placing an NPC |
 | `empty` | A minimal BepInEx plugin that logs when loaded |
 
 <details>
